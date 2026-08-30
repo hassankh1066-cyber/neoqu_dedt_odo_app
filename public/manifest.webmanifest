@@ -1,0 +1,27 @@
+{
+  "name": "NEOQU TO DO by neoqutech",
+  "short_name": "NEOQU TODO",
+  "description": "A professional installable task manager PWA by neoqutech.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050916",
+  "theme_color": "#050916",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open NEOQU TO DO",
+      "short_name": "Tasks",
+      "description": "Open your NEOQU task board.",
+      "url": "/"
+    }
+  ]
+}
